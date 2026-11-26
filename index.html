@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caine D. Montejo – Registered Pharmacist & Virtual Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f9f8;--surface:#fff;--ink:#10303a;--muted:#4a6a72;--navy:#0a4f5c;--accent:#ff8a78;--accent-ink:#3b0f08;--link:#0a6f7c;--soft:#dcefed;--line:#c9e2df;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08242a;--surface:#0d3239;--ink:#e4f4f2;--muted:#9cc4c1;--link:#6fd6d0;--soft:#124049;--line:#215660;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#08242a;--surface:#0d3239;--ink:#e4f4f2;--muted:#9cc4c1;--link:#6fd6d0;--soft:#124049;--line:#215660;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 'Nunito Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:Lexend,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.7rem,4vw,2.3rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:80px 0}
+nav{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;flex-wrap:wrap}
+nav b::before{content:"\271A  ";color:var(--accent)}nav b{font-family:Lexend,sans-serif;font-size:1.3rem;letter-spacing:.04em}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-size:.95rem}
+nav a{text-decoration:none;color:#fff;font-weight:500}nav a:hover{color:var(--accent);text-decoration:underline}
+.hero{border-radius:0 0 40px 40px;background:var(--navy);color:#fff;padding:64px 0 80px;background-image:radial-gradient(circle at 88% 18%,rgba(255,255,255,.14),transparent 38%),radial-gradient(circle at 5% 95%,rgba(255,138,120,.18),transparent 35%)}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+.kick{color:#ffb4a8;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.9rem}
+.hero h1{font-size:clamp(2rem,4.6vw,3.1rem);margin:.2em 0 .45em}
+.hero p{color:#d4ecea;max-width:56ch}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font:600 1rem 'Nunito Sans',sans-serif;text-decoration:none;border:2px solid var(--accent);cursor:pointer}
+.btn.p{background:var(--accent);color:var(--accent-ink)}.btn.p:hover{filter:brightness(1.1)}
+.btn.s{color:#fff;background:none}.btn.s:hover{background:rgba(255,255,255,.1)}
+.btn.d{border-color:var(--link);color:var(--link);background:none}.btn.d:hover{background:var(--soft)}
+.photo{justify-self:center;width:min(100%,300px);aspect-ratio:4/5;border-radius:28px;border:4px solid var(--accent);overflow:hidden;box-shadow:12px 12px 0 rgba(255,138,120,.3)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:-40px;position:relative}
+.stats a{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:8px;padding:18px 20px;text-decoration:none;box-shadow:0 6px 18px rgba(10,79,92,.14)}
+.stats a:hover{transform:translateY(-3px)}
+.stats b{display:block;font:600 1.5rem Lexend,sans-serif;color:var(--link)}.stats span{color:var(--muted);font-size:.95rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.band{background:var(--soft)}
+.card,details{background:var(--surface);border:1px solid var(--line);border-radius:16px}
+.card{padding:26px}
+details{margin-bottom:12px;padding:0}
+summary{cursor:pointer;padding:16px 20px;font:600 1.08rem Lexend,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--link);font-size:1.5rem;line-height:1}
+details[open]>summary::after{content:"\2212"}
+details[open]>summary{border-bottom:1px solid var(--line)}
+.dc{padding:16px 20px 18px}.dc p:last-child,.dc ul{margin-bottom:0}
+.dc ul{padding-left:1.15em;margin-top:0}
+.when{color:var(--muted);font:600 .92rem 'Nunito Sans',sans-serif;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none;margin:0 0 24px}
+.chips li{background:var(--surface);border:1px solid var(--line);padding:6px 14px;border-radius:6px;font-weight:500;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;align-items:start;margin-bottom:46px}
+.empty{color:var(--muted);grid-column:1/-1;margin:0;border:2px dashed var(--line);border-radius:10px;padding:26px;text-align:center}
+.grid details{margin:0}
+.tag{background:var(--accent);color:var(--accent-ink);padding:2px 10px;border-radius:4px;font:600 .75rem 'Nunito Sans',sans-serif;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.files{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.thumb img{height:110px;width:auto;max-width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.fl{color:var(--link);font-weight:600}
+.stars{color:#d99a14;font-size:1.2rem;letter-spacing:2px}
+.who{color:var(--muted);font-size:.95rem;margin:0}
+blockquote{margin:6px 0 10px}
+.sub2{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.sub2 h3{margin:0}
+.rm{margin-top:12px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:6px;padding:4px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.owner{border:2px dashed var(--accent);border-radius:10px;padding:24px;background:var(--surface);margin-top:10px}
+.owner .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0 18px}
+.owner label{display:block;font-size:.9rem;font-weight:600}
+.owner input,.owner textarea,.owner select{display:block;width:100%;margin-top:4px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.owner hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+.msg{color:var(--muted);margin:10px 0 0}
+.contact{background:var(--navy);color:#fff;text-align:center}
+.contact p{color:#d4ecea}.contact .btns{justify-content:center}
+.contact small{display:block;margin-top:36px;color:#8fc0bc}
+@media (max-width:800px){.hero .wrap,.two{grid-template-columns:1fr}.photo{order:-1;width:210px}section{padding:56px 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stats a:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>CAINE D. MONTEJO</b>
+<ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Portfolio</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<span class="kick">Registered Pharmacist · Virtual Assistant</span>
+<h1>Reliable Virtual Support, Backed by a Pharmacist's Accuracy.</h1>
+<p>Virtual Assistant | Administrative Support | Healthcare &amp; Business Support. I help businesses and professionals stay organized, save time, manage day-to-day tasks, and keep records accurate and compliant.</p>
+<div class="btns"><a class="btn p" href="#projects">View My Portfolio</a><a class="btn s" href="#contact">Let's Work Together</a></div>
+</div>
+<div class="photo"><img src="data:image/jpeg;base64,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" alt="Portrait of Caine D. Montejo"></div>
+</div></header>
+
+<div class="wrap"><div class="stats">
+<a href="#experience"><b>3+ years</b><span>In retail pharmacy</span></a>
+<a href="#experience"><b>Store in charge</b><span>Leading a pharmacy team</span></a>
+<a href="#skills"><b>5 courses</b><span>Certifications &amp; summits</span></a>
+<a href="#skills"><b>Excel · POS</b><span>Records &amp; reporting tools</span></a>
+</div></div>
+
+<section id="about"><div class="wrap two">
+<div><h2>About Me</h2>
+<p>I'm Caine, a Registered Pharmacist based in Cebu, Philippines, and I'm building my career as a Virtual Assistant. For more than three years I've worked as a retail pharmacist and store in charge, where accuracy, documentation, and customer care are part of every shift.</p>
+<p>That work gave me strong knowledge of medications, medical terminology, patient care, and healthcare operations, along with the discipline to meet company standards. I'm proficient with pharmacy systems, JDA software, a POS terminal, and Microsoft Excel, and I bring the same care to every task I take on for a client.</p>
+<ul class="chips"><li>Accurate</li><li>Organized</li><li>Responsible</li><li>Customer-focused</li><li>Compliance-minded</li><li>Team leader</li></ul>
+<a class="btn d" href="#experience">Read My Resume</a></div>
+<div><h3>Education</h3>
+<details open><summary>BS Pharmacy · 2022</summary><div class="dc">Southwestern University PHINMA</div></details>
+<details><summary>Senior High School · 2018 · With Honors</summary><div class="dc">Asian College of Technology – International Educational Foundation</div></details>
+<details><summary>Junior High School · 2016</summary><div class="dc">Apas National High School · Second Honorable Mention</div></details></div>
+</div></section>
+
+<section id="services" class="band"><div class="wrap">
+<h2>How I Can Help</h2><p style="color:var(--muted)">Tap a service to see what it covers.</p>
+<div class="two" style="gap:0 32px"><div>
+<details open><summary>Administrative support</summary><div class="dc">Preparing reports and documentation, keeping day-to-day operations running smoothly, and following up on tasks so nothing slips.</div></details>
+<details><summary>Records &amp; data management</summary><div class="dc">Accurate, organized records and stock or inventory tracking, using Microsoft Excel, Word and Office tools and POS and inventory systems.</div></details>
+<details><summary>Customer support</summary><div class="dc">Handling customer concerns and complaints calmly, answering questions, and communicating clearly and kindly.</div></details>
+</div><div>
+<details><summary>Healthcare &amp; medical support</summary><div class="dc">Translating medical terminology, working with electronic medical records, and supporting health-related businesses with careful, informed assistance.</div></details>
+<details><summary>Compliance &amp; documentation</summary><div class="dc">Keeping processes and paperwork in line with standards and local regulations, with attention to detail.</div></details>
+<details><summary>Team coordination &amp; planning</summary><div class="dc">Supervising staff, planning toward targets, and monitoring daily activity to keep a team on track.</div></details>
+</div></div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<details open><summary><span>Store Pharmacist and Store in Charge<span class="when">Rose Pharmacy Inc. · Jul 2024 – Present</span></span></summary><div class="dc"><ul>
+<li>Supervise pharmacy assistants and monitor daily store activities for efficient operations.</li><li>Handle and resolve customer complaints.</li><li>Lead planning toward company targets and monitor stock inventory and compliance with store-level standards.</li><li>Prepare store reports and documentation on operational performance and service quality.</li><li>Interpret and refill prescriptions and provide patient counseling.</li></ul></div></details>
+<details><summary><span>Store Pharmacist<span class="when">ThreeSixty Pharmacy · May 2023 – Jun 2024</span></span></summary><div class="dc"><ul>
+<li>Dispensed medication and checked for potential drug interactions and contraindications.</li><li>Promoted medication adherence and responsible medicine use.</li><li>Ensured safe storage of medicines in line with local pharmacy laws.</li><li>Compiled pharmacy documentation and kept accurate prescription records.</li><li>Promoted overall quality of life for patients.</li></ul></div></details>
+</div></section>
+
+<section id="skills" class="band"><div class="wrap">
+<h2>Skills &amp; Certifications</h2>
+<h3>Skills</h3>
+<ul class="chips"><li>Patient counseling</li><li>Interpreting and refilling prescriptions</li><li>Microsoft Excel, Word and Office</li><li>Electronic medical records</li><li>JDA software</li><li>POS terminal</li><li>Translating medical terminology</li></ul>
+<h3 id="certs">Certifications &amp; seminars</h3>
+<div class="grid" style="margin-bottom:0">
+<div class="card">Licensing for Drug Outlets Online Seminar</div>
+<div class="card">Enhancing Patient Care: Clinical Pharmacy in the Community Settings</div>
+<div class="card">Kidney Care Essentials: A Pharmacist's Guide to Renal Health and Disease Prevention</div>
+<div class="card">Rose Pharmacy National Pharmacists Summit</div>
+<div class="card">RPI Pharmacists Summit: "The Rose Standard of Value: Sincerely Serving, Passionately Caring"</div>
+</div>
+<div id="certlist" class="grid" style="margin:16px 0 0"></div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>My Portfolio</h2>
+<div id="projects" class="grid"></div>
+<div id="reviews-anchor"></div>
+</div></section>
+
+<section id="reviews" class="band"><div class="wrap">
+<div class="sub2"><h2 style="margin:0">Client Reviews</h2><a class="btn d" href="mailto:montejocaine@gmail.com?subject=Client%20review%20for%20Caine%20Montejo&body=Name%3A%0ACompany%20or%20role%3A%0ARating%20(1-5)%3A%0AMy%20review%3A%0A">Leave a Review</a></div>
+<div id="reviewlist" class="grid"></div>
+<div id="ownerpanel"></div>
+<script type="application/json" id="pf-data">{"projects":[],"reviews":[],"certs":[{"title":"Yellow Belt Certification (Lean Six Sigma)","meta":"20-hour training · Completed January 11, 2026","files":[{"id":"7c743188b3a70cfda4f7a0400abe95d3","name":"Yellow Belt Certification","type":"image/jpeg"}]}]}</script>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let's Work Together</h2>
+<p>Tell me what you need handled. I'll reply with how I can help.</p>
+<div class="btns"><a class="btn p" href="mailto:montejocaine@gmail.com">Email Me</a><a class="btn s" href="tel:+639976281437">Call 0997 628 1437</a></div>
+<p style="margin-top:24px">montejocaine@gmail.com · 09976281437 · Cebu, Philippines</p>
+<small>© 2026 Caine D. Montejo</small>
+</div></section>
+
+<script>
+(function(){
+function $(id){return document.getElementById(id)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+var state={projects:[],reviews:[]};
+try{state=JSON.parse($('pf-data').textContent)}catch(e){}
+if(!state.certs)state.certs=[];
+var owner=false,saving=false,AS=null,ID=/^[0-9a-f]{32}$/;
+function msg(t){var m=$('omsg');if(m)m.textContent=t}
+function rm(k,i){var b=el('button','rm','Remove');b.type='button';b.onclick=function(){state[k].splice(i,1);save()};return b}
+function fileNode(f){
+ if(!ID.test(f.id||''))return el('span');
+ var u='/_blob/'+f.id,a=el('a');a.href=u;a.target='_blank';a.rel='noopener noreferrer';
+ if((f.type||'').indexOf('image/')===0){a.className='thumb';var i=document.createElement('img');i.src=u;i.alt=f.name||'Project output';i.loading='lazy';a.appendChild(i)}
+ else{a.className='fl';a.textContent='Open: '+(f.name||'file')}
+ return a}
+async function up(list){var out=[];for(var i=0;i<list.length;i++){var r=await AS.upload(list[i]);out.push({id:r.id,name:list[i].name,type:r.contentType||list[i].type})}return out}
+function render(){
+ var P=$('projects');P.replaceChildren();
+ if(owner){var ab=el('a','btn p','+ Add a project or photos');ab.href='#ownerpanel';ab.style.gridColumn='1/-1';ab.style.justifySelf='start';P.appendChild(ab)}
+ if(!state.projects.length)P.appendChild(el('p','empty','Work samples and project outputs will be added here soon.'));
+ state.projects.forEach(function(p,i){
+  var d=document.createElement('details'),s=el('summary');s.appendChild(el('span',null,p.title));if(p.tag)s.appendChild(el('span','tag',p.tag));d.appendChild(s);
+  var c=el('div','dc');c.appendChild(el('p',null,p.desc||''));
+  var fs=el('div','files');(p.files||[]).forEach(function(f){fs.appendChild(fileNode(f))});c.appendChild(fs);
+  if(owner){
+   if(AS){var l=el('label','who','Add files to this project');var inp=document.createElement('input');inp.type='file';inp.multiple=true;
+    inp.onchange=async function(){if(!inp.files.length||saving)return;msg('Uploading...');try{var n=await up(inp.files);p.files=(p.files||[]).concat(n);save()}catch(e){msg('Upload failed: '+((e&&(e.code||e.message))||'error'))}};
+    l.appendChild(inp);c.appendChild(l)}
+   c.appendChild(rm('projects',i))}
+  d.appendChild(c);P.appendChild(d)});
+ var C=$('certlist');C.replaceChildren();
+ if(owner){var cb=el('a','btn p','+ Add a certificate');cb.href='#ownerpanel';cb.style.gridColumn='1/-1';cb.style.justifySelf='start';C.appendChild(cb)}
+ state.certs.forEach(function(x,i){var c=el('div','card');c.appendChild(el('b',null,x.title));if(x.meta)c.appendChild(el('p','who',x.meta));
+  var fs=el('div','files');(x.files||[]).forEach(function(f){fs.appendChild(fileNode(f))});c.appendChild(fs);if(owner)c.appendChild(rm('certs',i));C.appendChild(c)});
+ var R=$('reviewlist');R.replaceChildren();
+ if(!state.reviews.length)R.appendChild(el('p','empty','No reviews yet. Worked with Caine? Use the button above to send yours.'));
+ state.reviews.forEach(function(r,i){var c=el('div','card');var n=Math.max(1,Math.min(5,+r.stars||5));
+  var s=el('div','stars','\u2605'.repeat(n)+'\u2606'.repeat(5-n));s.setAttribute('aria-label',n+' out of 5 stars');c.appendChild(s);
+  c.appendChild(el('blockquote',null,'\u201C'+r.text+'\u201D'));c.appendChild(el('p','who',r.name+(r.role?', '+r.role:'')));
+  if(owner)c.appendChild(rm('reviews',i));R.appendChild(c)});
+}
+async function save(){
+ if(saving)return;saving=true;
+ try{var a=await claude.use('artifact');if(!a){msg('Saving is not available here.');saving=false;return}
+  var d=document.documentElement.cloneNode(true);
+  d.querySelector('#pf-data').textContent=JSON.stringify(state).replace(/</g,'\\u003c');
+  ['projects','certlist','reviewlist','ownerpanel'].forEach(function(id){d.querySelector('#'+id).replaceChildren()});
+  await a.publish('<!DOCTYPE html>\n'+d.outerHTML);
+ }catch(e){saving=false;msg('Could not save: '+((e&&(e.code||e.message))||'unknown error'))}
+}
+function fld(lab,tag,max,type){var l=el('label',null,lab);var i=document.createElement(tag);if(type)i.type=type;if(max)i.maxLength=max;l.appendChild(i);return{l:l,i:i}}
+function panel(){
+ var o=$('ownerpanel');o.replaceChildren();var box=el('div','owner');
+ box.appendChild(el('h3',null,'Owner tools: only you see this'));
+ box.appendChild(el('p','who','Add a work sample (with photos, documents, or PDFs) or a review you received. It goes live for everyone after saving.'));
+ var t=fld('Project title','input',80),g=fld('Category (e.g. Admin, Data, Pharmacy)','input',30),d=fld('Short description','textarea',400),f=fld('Files (images, PDFs)','input',0,'file');f.i.multiple=true;
+ var row=el('div','row');[t,g,d,f].forEach(function(x){row.appendChild(x.l)});if(!AS)f.l.style.display='none';box.appendChild(row);
+ var b1=el('button','btn p','Add project');b1.type='button';
+ b1.onclick=async function(){if(saving)return;if(!t.i.value.trim()){msg('Add a project title.');return}
+  try{var fl=[];if(AS&&f.i.files.length){msg('Uploading...');fl=await up(f.i.files)}
+   state.projects.push({title:t.i.value.trim(),tag:g.i.value.trim(),desc:d.i.value.trim(),files:fl});save()}
+  catch(e){msg('Upload failed: '+((e&&(e.code||e.message))||'error'))}};
+ box.appendChild(b1);box.appendChild(el('hr'));
+ var ct=fld('Certificate title','input',120),cm=fld('Issuer and year (optional)','input',80),cf=fld('Certificate image or PDF','input',0,'file');cf.i.multiple=true;
+ var rowc=el('div','row');[ct,cm,cf].forEach(function(x){rowc.appendChild(x.l)});if(!AS)cf.l.style.display='none';box.appendChild(rowc);
+ var b3=el('button','btn p','Add certificate');b3.type='button';
+ b3.onclick=async function(){if(saving)return;if(!ct.i.value.trim()){msg('Add a certificate title.');return}
+  try{var fl=[];if(AS&&cf.i.files.length){msg('Uploading...');fl=await up(cf.i.files)}
+   state.certs.push({title:ct.i.value.trim(),meta:cm.i.value.trim(),files:fl});save()}
+  catch(e){msg('Upload failed: '+((e&&(e.code||e.message))||'error'))}};
+ box.appendChild(b3);box.appendChild(el('hr'));
+ var n=fld('Client name','input',60),r=fld('Company or role (optional)','input',60),q=fld('Review text','textarea',400);
+ var sl=el('label',null,'Rating'),sel=document.createElement('select');[5,4,3,2,1].forEach(function(v){var op=document.createElement('option');op.value=v;op.textContent=v+' stars';sel.appendChild(op)});sl.appendChild(sel);
+ var row2=el('div','row');[n.l,r.l,sl,q.l].forEach(function(x){row2.appendChild(x)});box.appendChild(row2);
+ var b2=el('button','btn p','Add review');b2.type='button';
+ b2.onclick=function(){if(!n.i.value.trim()||!q.i.value.trim()){msg('Add a name and review text.');return}state.reviews.push({name:n.i.value.trim(),role:r.i.value.trim(),stars:+sel.value,text:q.i.value.trim()});save()};
+ box.appendChild(b2);var m=el('p','msg');m.id='omsg';box.appendChild(m);o.appendChild(box)}
+render();
+(async function(){try{var u=await claude.use('user');owner=!!(u&&u.isOwner());
+ if(owner){try{AS=await claude.use('assets')}catch(e){AS=null}panel();render()}}catch(e){}})();
+})();
+</script>
+</body>
+</html>
